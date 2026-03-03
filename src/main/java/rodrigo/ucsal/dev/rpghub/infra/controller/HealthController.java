@@ -1,4 +1,4 @@
-package rodrigo.ucsal.dev.rpghub.controller;
+package rodrigo.ucsal.dev.rpghub.infra.controller;
 
 
 import org.springframework.web.bind.annotation.GetMapping;
